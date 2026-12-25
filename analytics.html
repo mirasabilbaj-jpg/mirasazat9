@@ -1,0 +1,43 @@
+<!doctype html><html lang="kk"><head><script id="qw-base">(()=>{if(!/^https?:$/.test(location.protocol))return;const routeNames=new Set(['index','map','reserves','redbook','analytics','assistant','quiz','authors']);let p=location.pathname;const stripped=p.replace(/\/+$/,'');const leaf=stripped.split('/').pop();let dir;if(p.endsWith('/'))dir=routeNames.has(leaf)?stripped.slice(0,stripped.lastIndexOf('/')+1):p;else dir=p.slice(0,p.lastIndexOf('/')+1);const b=document.createElement('base');b.href=new URL(dir||'/',location.origin).href;document.head.appendChild(b)})();</script><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Аналитика | Qazaq Wildlife</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="music.css"><link rel="stylesheet" href="analytics-population.css"><link rel="stylesheet" href="barys-guide.css"></head><body data-page="4"><header><a class="brand" href="index.html">QAZAQ<span> WILDLIFE</span></a><nav><a href="index.html">Басты бет</a><a href="map.html">Қазақстан картасы</a><a href="reserves.html">Қорықтар картасы</a><a href="redbook.html">Қызыл кітап</a><a href="analytics.html" aria-current="page">Аналитика</a><a href="assistant.html">AI ассистент</a><a href="quiz.html">Quiz</a><a href="authors.html">Авторлар туралы</a></nav></header><main>
+<section>
+  <div class="eyebrow">05 / АНАЛИТИКА</div>
+  <h1>Аналитика және динамикалық кесте</h1>
+  <div id="stats" class="stats"></div>
+  <div class="panel">
+    <h2>Категориялар бойынша бөлініс</h2>
+    <div id="bars"></div>
+    <p id="analysis"></p>
+    <p class="muted">Мұндағы сандар — осы сайт каталогына енгізілген оқу жобасының мәліметтері.</p>
+  </div>
+  <details class="analytics-disclosure" id="compareDisclosure">
+    <summary><span class="ad-title">Жануарларды салыстыру</span><span class="ad-action"><span class="ad-show">Ашу</span><span class="ad-hide">Жабу</span><span class="ad-chevron" aria-hidden="true"></span></span></summary>
+    <div id="compareAnimals" class="cmp-panel" aria-label="Жануарларды салыстыру"></div>
+  </details>
+  <details class="analytics-disclosure" id="tableDisclosure">
+    <summary><span class="ad-title">Динамикалық кесте</span><span class="ad-action"><span class="ad-show">Ашу</span><span class="ad-hide">Жабу</span><span class="ad-chevron" aria-hidden="true"></span></span></summary>
+    <div class="ad-content">
+  <div class="controls">
+    <input id="search" placeholder="Іздеу">
+    <select id="category"></select>
+    <select id="sort">
+      <option value="name">Атауы А–Я</option>
+      <option value="reverse">Атауы Я–А</option>
+      <option value="region">Картада жиі кездесуі</option>
+      <option value="red">Алдымен Қызыл кітап</option>
+    </select>
+  </div>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>Жануар</th><th>Категория</th><th>Мекені</th><th>Картада неше облыс тізіміне кірген</th><th>Мәртебесі</th></tr></thead>
+      <tbody id="table"></tbody>
+    </table>
+  </div>
+  </div>
+  </details>
+  <details class="analytics-disclosure" id="populationDisclosure">
+    <summary><span class="ad-title" id="populationDisclosureTitle">Жануарлар популяциясының динамикасы</span><span class="ad-action"><span class="ad-show">Ашу</span><span class="ad-hide">Жабу</span><span class="ad-chevron" aria-hidden="true"></span></span></summary>
+    <div id="populationDynamics" class="population-panel" aria-labelledby="populationDisclosureTitle"></div>
+  </details>
+  <div class="panel additional-tools" aria-labelledby="toolsTitle"><h2 id="toolsTitle">Қосымша құралдар</h2><div id="links"></div></div>
+</section>
+</main><footer><strong>QAZAQ WILDLIFE</strong><p>Авторлар: Әбілбай Мирас, Ибадолла Азат · Нархоз университеті · Цифрлық технологиялар мектебі · Мамандық: BBA in Management · 1-курс · АКТ · © 2026</p><p>Оқу жобасы · <a href="https://www.iucnredlist.org/">IUCN</a> · <a href="https://www.gbif.org/">GBIF</a> · <a href="https://adilet.zan.kz/">Әділет</a></p></footer><dialog id="detail"><button class="dialog-close" id="close">Жабу ×</button><div id="detailBody"></div></dialog><script src="data.js"></script><script src="knowledge.js"></script><script src="i18n-data.js"></script><script src="i18n.js"></script><script src="script.js"></script><script src="comparison-atlas.js"></script><script src="compare.js"></script><script src="population-sources.js"></script><script src="population.js"></script><script>WildlifeI18n.start();</script><script src="music.js"></script><script src="barys-reserve-index.js"></script><script src="barys-guide-engine.js"></script><script src="barys-guide-manual.js"></script><script src="barys-guide.js"></script></body></html>

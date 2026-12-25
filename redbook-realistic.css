@@ -1,0 +1,136 @@
+/* V44 — physical hardcover and two-sided flexible paper. Scoped to Red Book. */
+.red-book-app .book-shell {
+  perspective: 1900px;
+  perspective-origin: 50% 46%;
+  overflow: visible;
+  --cover-width: calc(50% - 5px);
+  --cover-h: var(--book-height,500px);
+}
+.red-book-app .book-shadow {
+  top: 10%; bottom: -18px; left: 5%; right: 5%;
+  background: #3f071e; opacity: .22; filter: blur(24px);
+  transition: left .7s ease, right .7s ease, opacity .7s ease;
+}
+.red-book-app .book-shell:not(.rb-is-open):not(.rb-motion) .book-shadow {left:27%;right:27%;opacity:.36}
+.red-book-app .closed-cover:not(.opening-leaf) {
+  position:relative; width:var(--cover-width); height:var(--cover-h);
+  min-height:0; margin:0 auto; padding:18px 18px 18px 26px;
+  border-radius:6px 13px 13px 6px; 
+  background:
+    linear-gradient(90deg,#35050b 0,#6c111e 2%,#b43b46 4%,#7e1525 6%,transparent 12%,transparent 92%,#4a0a1270),
+    radial-gradient(ellipse at 38% 18%,#ac3542,#781422 65%,#530b17);
+  box-shadow:4px 4px 0 #e5d4b9,7px 7px 0 #ae9272,10px 10px 0 #5d101c,15px 19px 22px #3d071e4a,inset 0 0 0 2px #55101d,inset 0 0 18px #42060b5c;
+  transition:filter .2s,box-shadow .2s;
+}
+.red-book-app .closed-cover:not(.opening-leaf)::before{
+  content:"";position:absolute;inset:3px;pointer-events:none;border-radius:inherit;
+  background:repeating-linear-gradient(112deg,#ffffff03 0 1px,#26040711 1px 2px,transparent 2px 5px);
+  box-shadow:inset 1px 1px 3px #fff2,inset -1px -1px 4px #230308;
+}
+.red-book-app .closed-cover:not(.opening-leaf):hover{filter:brightness(1.06)}
+.red-book-app .cover-frame{
+  position:relative; border:1px solid #c69a55; outline:1px solid #a67438;outline-offset:4px;
+  box-shadow:inset 0 0 0 4px #a8713930; color:#ecd29a; text-shadow:0 1px 1px #3a080b;
+}
+.red-book-app .cover-frame h2{color:#f5d9a0;text-shadow:1px 2px 1px #5d161b,0 -1px 0 #fae4b5; font-size:clamp(30px,4vw,48px)}
+.red-book-app .cover-frame img{width:min(66%,250px)}
+.red-book-app .book-spread{
+  background:linear-gradient(90deg,#640e1a,#8c2330 1%,#b17462 2%,#f7ebd3 4%,#b9a185 49%,#6c403b 50%,#f6ead2 51%,#b99a78 98%,#711522 99%,#4c0712);
+  border-radius:8px 13px 13px 8px;
+  box-shadow:0 3px 0 #8e3b40,0 6px 0 #d8c5a7,0 7px 0 #99806a,0 9px 0 #5d1420,5px 20px 35px #47112440;
+  padding:9px 12px 13px;
+}
+.red-book-app .book-spread::before{
+  content:""; position:absolute; z-index:0; inset:7px 8px 2px;
+  border-radius:7px 9px 9px 7px;
+  background:repeating-linear-gradient(0deg,#a78d72 0 1px,#f7ead3 1px 3px);
+  pointer-events:none;
+}
+.red-book-app .book-spread::after{
+  z-index:2;top:9px;bottom:13px;width:20px;border-radius:0;
+  background:linear-gradient(90deg,transparent,#4f201b18 25%,#43221d62 49%,#fff6db80 55%,#76513b29 75%,transparent);
+}
+.red-book-app .book-page{
+  background:linear-gradient(105deg,#fffcf3,#fff9ec 70%,#f5e9d3);
+  border-radius:5px 9px 8px 4px;
+  box-shadow:1px 1px 2px #8f68442a;
+}
+.red-book-app .book-page.left{
+  background:linear-gradient(90deg,#fffcf4 0%,#fff9ed 83%,#f1e4cb 96%,#bda58a 100%);
+  box-shadow:inset -9px 0 13px #7a50321a;
+}
+.red-book-app .book-page.right{
+  background:linear-gradient(90deg,#c1a88e 0%,#f1e4cd 4%,#fff9ed 17%,#fffcf5 99%);
+  box-shadow:inset 9px 0 13px #7a50321a;
+}
+.red-book-app .book-page::before{
+  z-index:0; background:repeating-linear-gradient(107deg,#8b602404 0 1px,transparent 1px 4px);
+}
+.red-book-app .book-shell.rb-motion .book-spread{pointer-events:none}
+.red-book-app .book-shell.rb-motion .closed-cover:not(.opening-leaf){pointer-events:none}
+.red-book-app .rb-turn-stage{
+  position:absolute; inset:0; z-index:9; pointer-events:none;
+  transform-style:preserve-3d; overflow:visible;
+}
+.red-book-app .rb-paper-strip{
+  position:absolute; top:0;left:0; transform-origin:0 50%;
+  transform-style:preserve-3d; will-change:transform;
+}
+.red-book-app .rb-paper-face{
+  position:absolute; inset:0; overflow:hidden;
+  backface-visibility:hidden; -webkit-backface-visibility:hidden;
+  background:#fff9ec;
+}
+.red-book-app .rb-paper-back{transform:rotateY(180deg)}
+.red-book-app .rb-paper-face .book-page{
+  position:absolute; top:0; margin:0; height:100%; min-height:0; overflow:hidden;
+  box-sizing:border-box; border-radius:0; box-shadow:none;
+}
+.red-book-app .rb-paper-light{position:absolute;inset:0;pointer-events:none;z-index:5}
+.red-book-app .rb-cast{
+  position:absolute; z-index:3; pointer-events:none; opacity:0;
+  background:linear-gradient(90deg, #2d0e1b70, #7e4a2638 42%,transparent);
+  transform-origin:center left; will-change:opacity,transform;
+  border-radius:3px;
+}
+.red-book-app .rb-hard-leaf{
+  position:absolute; transform-style:preserve-3d; transform-origin:0 50%; 
+  will-change:transform; z-index:10; pointer-events:none;
+}
+.red-book-app .rb-hard-face{
+  position:absolute; inset:0; backface-visibility:hidden; -webkit-backface-visibility:hidden;
+  border-radius:6px 12px 12px 6px; overflow:hidden;
+}
+.red-book-app .rb-hard-front .closed-cover:not(.opening-leaf){
+  width:100%;height:100%;margin:0;box-shadow:inset 0 0 0 2px #5e0b18,inset 0 0 18px #42060b5c;
+}
+.red-book-app .rb-hard-back{transform:rotateY(180deg);background:#5f1220;padding:8px;box-shadow:inset 0 0 0 2px #3e0b15}
+.red-book-app .rb-hard-back .book-page{height:100%;width:100%;padding:14px 19px;overflow:hidden}
+.red-book-app .rb-hard-edge{
+  position:absolute;top:0;bottom:0;width:8px;right:-4px;background:#4f0c16;
+  transform:rotateY(90deg);transform-origin:50% 50%;border-radius:2px;
+}
+.red-book-app .rb-mobile-leaf{position:absolute;z-index:9;transform-origin:left center;pointer-events:none;overflow:hidden;will-change:transform,opacity}
+.red-book-app .rb-mobile-leaf .book-page{height:100%;overflow:hidden}
+.red-book-app .rb-mobile-leaf.rb-backward{transform-origin:right center}
+@media(max-width:720px){
+  .red-book-app .book-shell{height:auto;--cover-width:min(100%,390px);--cover-h:390px;perspective:1200px}
+  .red-book-app .closed-cover:not(.opening-leaf){height:var(--cover-h);padding:16px 16px 16px 23px}
+  .red-book-app .book-spread{gap:8px;padding:8px}
+  .red-book-app .book-page.left,.red-book-app .book-page.right{background:linear-gradient(100deg,#f1e4cf,#fffcf3 8%,#fff9ec 100%);box-shadow:inset 6px 0 12px #78503314}
+  .red-book-app .cover-frame img{width:min(57%,195px)}
+  .red-book-app .book-shell:not(.rb-is-open):not(.rb-motion) .book-shadow{left:10%;right:10%}
+}
+@media(max-width:380px){.red-book-app .book-shell{--cover-h:360px}.red-book-app .cover-frame h2{font-size:30px}}
+@media(prefers-reduced-motion:reduce){.red-book-app .book-shadow,.red-book-app .closed-cover{transition:none!important}}
+/* A lifted sheet may project beyond its footprint; don't create a horizontal scrollbar. */
+.redbook-theme{overflow-x:clip}
+
+/* V45: opaque board faces, precise alignment with the printed page. */
+.red-book-app .rb-hard-front,.red-book-app .rb-hard-back{
+  isolation:isolate; background:#711522;
+}
+.red-book-app .rb-hard-back{padding:0;background:#fff9ec;box-shadow:none;border-radius:5px 9px 8px 4px}
+.red-book-app .rb-hard-back .book-page{position:relative;width:100%;height:100%;margin:0;overflow:hidden}
+.red-book-app .rb-hard-face[style*="visibility: hidden"]{pointer-events:none}
+.red-book-app .rb-paper-face{isolation:isolate}

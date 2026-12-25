@@ -1,0 +1,58 @@
+<!doctype html><html lang="kk"><head><script id="qw-base">(()=>{if(!/^https?:$/.test(location.protocol))return;const routeNames=new Set(['index','map','reserves','redbook','analytics','assistant','quiz','authors']);let p=location.pathname;const stripped=p.replace(/\/+$/,'');const leaf=stripped.split('/').pop();let dir;if(p.endsWith('/'))dir=routeNames.has(leaf)?stripped.slice(0,stripped.lastIndexOf('/')+1):p;else dir=p.slice(0,p.lastIndexOf('/')+1);const b=document.createElement('base');b.href=new URL(dir||'/',location.origin).href;document.head.appendChild(b)})();</script><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Қызыл кітап | Qazaq Wildlife</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="music.css"><link rel="stylesheet" href="redbook-videos.css"><link rel="stylesheet" href="redbook-realistic.css"><link rel="stylesheet" href="barys-guide.css"></head><body data-page="3" class="redbook-theme"><header><a class="brand" href="index.html">QAZAQ<span> WILDLIFE</span></a><nav><a href="index.html">Басты бет</a><a href="map.html">Қазақстан картасы</a><a href="reserves.html">Қорықтар картасы</a><a href="redbook.html" aria-current="page">Қызыл кітап</a><a href="analytics.html">Аналитика</a><a href="assistant.html">AI ассистент</a><a href="quiz.html">Quiz</a><a href="authors.html">Авторлар туралы</a></nav></header><main>
+<section class="redbook-section">
+  <div class="eyebrow">04 / ҚЫЗЫЛ КІТАП</div>
+  <h1>Қазақстанның Қызыл кітабы</h1>
+  <p class="lead">Интерактивті цифрлық кітап. Мұқабаны ашып, жануарлар туралы оқыңыз. Әр парақта бір жануар, оның тіршілігі, саны, қорғалатын аумақтары және табиғатты қорғау шаралары көрсетілген. Бұл ресми тізбенің толық көшірмесі емес. Қорықта қорғалатын барлық жануар Қызыл кітапқа кірмейді. Жаңа парақтарда расталмаған популяция саны көрсетілмейді.</p>
+
+  <a class="rb-video-jump" href="#redbook-videos" aria-label="Бейнероликтерге өту"><span>Бейнероликтерге өту</span><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 4v15m-6-6 6 6 6-6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+  <div id="redBookApp" class="red-book-app">
+    <div class="book-toolbar">
+      <button id="prevPage" class="book-nav">← Алдыңғы бет</button>
+      <div class="book-status"><strong id="bookTitle" aria-live="polite">Цифрлық Қызыл кітап</strong><span id="pageIndicator">Мұқаба</span></div>
+      <button id="nextPage" class="book-nav">Ашу →</button>
+    </div>
+
+    <div class="book-shell">
+      <div class="book-shadow"></div>
+      <div id="closedCover" class="closed-cover" role="button" tabindex="0" aria-label="Кітапты ашу"><div class="cover-frame"><span>QAZAQ WILDLIFE · 2026</span><h2>ҚЫЗЫЛ<br>КІТАП</h2><img src="assets/gold-emblem.svg" alt="Алтын түсті табиғат эмблемасы"><p>Қазақстанның сирек жануарлары</p><small>Цифрлық биоэнциклопедия</small></div></div>
+      <div class="book-spread" id="bookSpread" hidden>
+        <article class="book-page left" id="leftPage"></article>
+        <article class="book-page right" id="rightPage"></article>
+      </div>
+    </div>
+
+    <div class="book-thumbs-wrap panel" id="bookContents" hidden>
+      <h2>Мазмұны</h2>
+      <p class="muted">Кез келген жануарға бірден өту үшін төмендегі карточкалардың бірін бас.</p>
+      <div id="bookThumbs" class="book-thumbs"></div>
+    </div>
+  </div>
+
+
+</section>
+<p class="muted">Жануар суреттері — AI арқылы жасалған көрнекі иллюстрациялар, табиғатта түсірілген деректі фотолар емес.</p><section id="redbook-videos" class="rb-video-section rb-video-live" aria-labelledby="rb-video-heading" tabindex="-1">
+<div class="rb-live-copy">
+  <div class="eyebrow">QAZAQ WILDLIFE · MEDIA</div>
+  <h2 id="rb-video-heading">Бейнероликтер</h2>
+  <article class="rb-live-card">
+    <div class="rb-live-player">
+      <video controls playsinline preload="none" poster="assets/videos/qazaq-wildlife-poster.jpg" aria-label="Қар барысы туралы бейнеролик">
+        <source src="assets/videos/qazaq-wildlife.mp4" type="video/mp4">
+        <a href="assets/videos/qazaq-wildlife.mp4">Бейнероликті ашу</a>
+      </video>
+    </div>
+    <div class="rb-live-details">
+      <h3>Қар барысы</h3>
+      <span class="rb-live-duration">0:49</span>
+      <p>Қазақстанның сирек кездесетін жануары туралы әлеуметтік бейнеролик.</p>
+    </div>
+  </article>
+</div>
+<a class="rb-youtube-card" href="https://youtube.com/@qazaqwildlife?si=HGMYjDPPCUsdLHrN" target="_blank" rel="noopener noreferrer" aria-label="Біздің YouTube арнамызға өту">
+  <h3>Біздің YouTube арнамыз</h3>
+  <span class="rb-youtube-qr"><img src="assets/qazaq-wildlife-youtube-qr.png" alt="QazaqWildLife YouTube QR-коды" width="1206" height="2622" loading="lazy"></span>
+  <span class="rb-youtube-handle">@QazaqWildLife</span>
+  <span class="rb-youtube-button">YouTube арнасына өту <span aria-hidden="true">↗</span></span>
+</a>
+</section>
+</main><footer><strong>QAZAQ WILDLIFE</strong><p>Авторлар: Әбілбай Мирас, Ибадолла Азат · Нархоз университеті · Цифрлық технологиялар мектебі · Мамандық: BBA in Management · 1-курс · АКТ · © 2026</p><p>Оқу жобасы · <a href="https://www.iucnredlist.org/">IUCN</a> · <a href="https://www.gbif.org/">GBIF</a> · <a href="https://adilet.zan.kz/">Әділет</a></p></footer><dialog id="detail"><button class="dialog-close" id="close">Жабу ×</button><div id="detailBody"></div></dialog><script src="data.js"></script><script src="conservation.js"></script><script src="knowledge.js"></script><script src="i18n-data.js"></script><script src="i18n.js"></script><script src="redbook-realistic.js"></script><script src="script.js"></script><script>WildlifeI18n.start();</script><script src="music.js"></script><script src="redbook-videos.js"></script><script src="barys-reserve-index.js"></script><script src="barys-guide-engine.js"></script><script src="barys-guide-manual.js"></script><script src="barys-guide.js"></script></body></html>

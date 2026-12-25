@@ -1,0 +1,20 @@
+<!doctype html><html lang="kk"><head><script id="qw-base">(()=>{if(!/^https?:$/.test(location.protocol))return;const routeNames=new Set(['index','map','reserves','redbook','analytics','assistant','quiz','authors']);let p=location.pathname;const stripped=p.replace(/\/+$/,'');const leaf=stripped.split('/').pop();let dir;if(p.endsWith('/'))dir=routeNames.has(leaf)?stripped.slice(0,stripped.lastIndexOf('/')+1):p;else dir=p.slice(0,p.lastIndexOf('/')+1);const b=document.createElement('base');b.href=new URL(dir||'/',location.origin).href;document.head.appendChild(b)})();</script><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>AI ассистент | Qazaq Wildlife</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="music.css"><link rel="stylesheet" href="barys-guide.css"></head><body data-page="5"><header><a class="brand" href="index.html">QAZAQ<span> WILDLIFE</span></a><nav><a href="index.html">Басты бет</a><a href="map.html">Қазақстан картасы</a><a href="reserves.html">Қорықтар картасы</a><a href="redbook.html">Қызыл кітап</a><a href="analytics.html">Аналитика</a><a href="assistant.html" aria-current="page">AI ассистент</a><a href="quiz.html">Quiz</a><a href="authors.html">Авторлар туралы</a></nav></header><main>
+<section>
+  <div class="eyebrow">06 / AI АССИСТЕНТ</div>
+  <h1>Жасанды интеллект көмекшісі</h1>
+  <p class="muted">77 жануар · 770 факт · 616 биологиялық бөлім. Сұраққа бейімделетін жергілікті іздеу. Нақты генеративті AI сервер арқылы қосылады.</p>
+  <div class="two">
+    <div class="panel">
+      <h2>Факт генераторы</h2>
+      <select id="factAnimal"></select>
+      <p id="fact" class="fact">77 жануардың бірін таңда: 10 факт және 8 кеңейтілген биологиялық бөлім.</p>
+      <button id="generate">Толық ақпарат алу</button>
+    </div>
+    <div class="panel">
+      <h2>Wildlife Assistant</h2><p id="assistantMode" class="muted">Жергілікті деректер · офлайн</p>
+      <div id="chat" aria-live="polite"><div class="bubble">Сәлем! Мысалы, «Қар барысы қайда мекендейді?» «Киіктің салмағы қанша?», «Манул неше жыл өмір сүреді?» «Қар барысы туралы 200 сөздік толық ақпарат бер», «Киік статистикасы» немесе «Қызыл кітап жануарлары қандай?» деп сұрай аласың.</div></div>
+      <form id="chatForm"><input id="question" maxlength="2000" required placeholder="Сұрағыңды жаз"><button>Жіберу</button></form><button id="skipTyping" type="button" hidden>Жауапты бірден көрсету</button>
+    </div>
+  </div>
+</section>
+</main><footer><strong>QAZAQ WILDLIFE</strong><p>Авторлар: Әбілбай Мирас, Ибадолла Азат · Нархоз университеті · Цифрлық технологиялар мектебі · Мамандық: BBA in Management · 1-курс · АКТ · © 2026</p><p>Оқу жобасы · <a href="https://www.iucnredlist.org/">IUCN</a> · <a href="https://www.gbif.org/">GBIF</a> · <a href="https://adilet.zan.kz/">Әділет</a></p></footer><dialog id="detail"><button class="dialog-close" id="close">Жабу ×</button><div id="detailBody"></div></dialog><script src="data.js"></script><script src="knowledge.js"></script><script src="conservation.js"></script><script src="reserves-data.js"></script><script src="assistant-engine.js"></script><script src="i18n-data.js"></script><script src="i18n.js"></script><script src="script.js"></script><script>WildlifeI18n.start();</script><script src="music.js"></script><script src="barys-reserve-index.js"></script><script src="barys-guide-engine.js"></script><script src="barys-guide-manual.js"></script><script src="barys-guide.js"></script></body></html>

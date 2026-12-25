@@ -1,0 +1,47 @@
+<!doctype html><html lang="kk"><head><script id="qw-base">(()=>{if(!/^https?:$/.test(location.protocol))return;const routeNames=new Set(['index','map','reserves','redbook','analytics','assistant','quiz','authors']);let p=location.pathname;const stripped=p.replace(/\/+$/,'');const leaf=stripped.split('/').pop();let dir;if(p.endsWith('/'))dir=routeNames.has(leaf)?stripped.slice(0,stripped.lastIndexOf('/')+1):p;else dir=p.slice(0,p.lastIndexOf('/')+1);const b=document.createElement('base');b.href=new URL(dir||'/',location.origin).href;document.head.appendChild(b)})();</script><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Басты бет | Qazaq Wildlife</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="music.css"><link rel="stylesheet" href="barys-guide.css"></head><body data-page="0"><header><a class="brand" href="index.html">QAZAQ<span> WILDLIFE</span></a><nav><a href="index.html" aria-current="page">Басты бет</a><a href="map.html">Қазақстан картасы</a><a href="reserves.html">Қорықтар картасы</a><a href="redbook.html">Қызыл кітап</a><a href="analytics.html">Аналитика</a><a href="assistant.html">AI ассистент</a><a href="quiz.html">Quiz</a><a href="authors.html">Авторлар туралы</a></nav></header><main>
+<section class="hero hero-slideshow">
+  <div class="hero-slides" aria-hidden="true">
+    <img class="hero-slide is-current" src="assets/hero.jpg" alt="" fetchpriority="high">
+    <img class="hero-slide" alt="" decoding="async">
+  </div>
+  <button type="button" class="hero-slideshow-toggle" hidden aria-label="Фон ауысуын тоқтату"><span aria-hidden="true">Ⅱ</span></button>
+  <div class="hero-content">
+    <div class="eyebrow">Қазақстанның жануарлар әлемі</div>
+    <h1>Qazaq Wildlife —<br>еліміздің жабайы табиғат каталогы</h1>
+    <p>Бұл сайтта Қазақстан картасы, өңірлік жануарлар каталогы, қорықтар картасы, Қызыл кітап түрлері, аналитика және AI ассистент бір жүйеге біріктірілді.</p>
+    <div class="hero-actions"><a class="button" href="#catalog">Каталогты ашу</a><a class="button alt" href="map.html">Картаға өту</a><a class="button alt" href="reserves.html">Қорықтар картасы</a><a class="button alt" href="quiz.html">Quiz</a></div>
+  </div>
+</section>
+<section class="quick-stats">
+  <div class="stat"><strong>77</strong>каталог жазбасы</div>
+  <div class="stat"><strong>17</strong>басылатын облыс</div>
+  <div class="stat"><strong>77</strong>жалпы каталог (түр және кіші түр)</div>
+  <div class="stat"><strong>8</strong>толық бөлім</div>
+</section>
+<section class="grid-2">
+  <div class="panel">
+    <div class="eyebrow">ЖОБАНЫҢ ҚҰРЫЛЫМЫ</div>
+    <h2>Сайтта не бар?</h2>
+    <div class="feature-grid">
+      <div class="feature-card"><div class="eyebrow">01</div><h3><a href="index.html#catalog">Каталог</a></h3><p>Жануарлар категориялары бойынша іздеу және толық мәліметтер.</p></div>
+      <div class="feature-card"><div class="eyebrow">02</div><h3><a href="map.html">Қазақстан картасы</a></h3><p>Облысты басып, сол өңірдегі жануарлар тізімін көру.</p></div>
+      <div class="feature-card"><div class="eyebrow">03</div><h3><a href="reserves.html">Қорықтар картасы</a></h3><p>10 қорықтың аумағын үлкейтіп, берілген жануарлар тізімін зерттеу.</p></div>
+      <div class="feature-card"><div class="eyebrow">04</div><h3><a href="redbook.html">Қызыл кітап</a></h3><p>Сирек жануарлар туралы интерактивті цифрлық кітап.</p></div>
+      <div class="feature-card"><div class="eyebrow">05</div><h3><a href="analytics.html">Аналитика</a></h3><p>Категориялық бөлініс, статистика және динамикалық кесте.</p></div>
+      <div class="feature-card"><div class="eyebrow">06</div><h3><a href="assistant.html">AI ассистент</a></h3><p>Жануарлар мен қорықтар туралы сұрақтарға жауап алу.</p></div>
+    </div>
+  </div>
+  <div class="panel">
+    <div class="eyebrow">ЕСКЕРТПЕ</div>
+    <h2>Деректер туралы</h2>
+    <p>Бұл нұсқа оқу жобасына бейімделген. Жануарлар тізімі мен өңірлік таралымы көрнекілік және қорғау мақсатында берілген. Қажет болса, кейін оны ғылыми дереккөздермен тереңдетіп толықтыруға болады.</p>
+    <p class="muted">Бастапқы 20 жануардың AI иллюстрациялары осы жоба үшін жаңадан генерацияланды және сайттың өз ішінде сақталған.</p>
+  </div>
+</section>
+<section id="catalog">
+  <div class="eyebrow">01 / КАТАЛОГ</div>
+  <h2>Жануарлар каталогы</h2>
+  <div class="controls"><input id="search" placeholder="Жануарды іздеу"><select id="category"></select></div>
+  <div id="cards" class="cards"></div>
+</section>
+<p class="muted">Жануар суреттері — AI арқылы жасалған көрнекі иллюстрациялар, табиғатта түсірілген деректі фотолар емес.</p></main><footer><strong>QAZAQ WILDLIFE</strong><p>Авторлар: Әбілбай Мирас, Ибадолла Азат · Нархоз университеті · Цифрлық технологиялар мектебі · Мамандық: BBA in Management · 1-курс · АКТ · © 2026</p><p>Оқу жобасы · <a href="https://www.iucnredlist.org/">IUCN</a> · <a href="https://www.gbif.org/">GBIF</a> · <a href="https://adilet.zan.kz/">Әділет</a></p></footer><dialog id="detail"><button class="dialog-close" id="close">Жабу ×</button><div id="detailBody"></div></dialog><script src="data.js"></script><script src="knowledge.js"></script><script src="i18n-data.js"></script><script src="i18n.js"></script><script src="script.js"></script><script>WildlifeI18n.start();</script><script src="music.js"></script><script src="hero-slideshow.js"></script><script src="barys-reserve-index.js"></script><script src="barys-guide-engine.js"></script><script src="barys-guide-manual.js"></script><script src="barys-guide.js"></script></body></html>
